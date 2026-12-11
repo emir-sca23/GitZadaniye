@@ -1,5 +1,5 @@
 # GitZadaniye
 
-vsem privet
+vsem privet.
 
 emir,shakhizada,amina
